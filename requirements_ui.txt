@@ -1,0 +1,9 @@
+# AirLLM 网页界面所需依赖（不含 torch，torch 由 run.bat 从 CUDA 源单独安装）
+gradio>=4.0
+huggingface_hub>=0.23
+transformers>=5.8
+accelerate>=1.0
+safetensors
+sentencepiece
+scipy
+tqdm

@@ -7,3 +7,12 @@ dist
 __pycache__
 # Package README is generated from the top-level README.md at build time
 air_llm/README.md
+
+# --- 新增网页界面相关：避免把大文件/本地环境传到仓库 ---
+.venv/
+venv/
+airllm_models/
+# HuggingFace 缓存（模型权重，几十~几百 GB）
+.cache/
+**/.cache/
+.hf_cache/
